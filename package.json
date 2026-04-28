@@ -1,0 +1,19 @@
+{
+  "name": "librogamevault",
+  "version": "1.0.0",
+  "description": "Ejercicio didáctico de TypeScript — Sistema de inventario de videojuegos y libros",
+  "scripts": {
+    "build": "tsc",
+    "check": "tsc --noEmit",
+    "fase1": "npx ts-node src/fase1-tipos/ejercicio.ts",
+    "fase2": "npx ts-node src/fase2-interfaces/ejercicio.ts",
+    "fase3": "npx ts-node src/fase3-clases/ejercicio.ts",
+    "fase4": "npx ts-node src/fase4-generics/ejercicio.ts",
+    "fase5": "npx ts-node src/fase5-avanzado/ejercicio.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.0.0"
+  }
+}
